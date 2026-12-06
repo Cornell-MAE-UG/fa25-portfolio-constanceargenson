@@ -18,7 +18,7 @@ cca63@cornell.edu
 *Bachelor of Science in Mechanical Engineering*  
 *Dyson Business Minor for Engineers*  
 Expected May 2028  
-GPA: 3.05  
+Sophmore
 
 **Relevant Coursework:**  
 Dynamics, Mechanical Design, Engineering Simulations, Linear Algebra, Statics, Thermodynamics, Differential Equations, Electromagnetism  
