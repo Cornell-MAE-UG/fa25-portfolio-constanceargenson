@@ -38,6 +38,15 @@ Here are a few engineering and design projects I have worked on at Cornell.
     <a href="/fa25-portfolio-constanceargenson/projects/fluid-mechanical-dissection/">View Project</a>
   </div>
 
+  <div class="project-card">
+    <img src="/fa25-portfolio-constanceargenson/assets/images/PitchPerfect.jpeg" alt="Pitch Perfect project image">
+    <h2>Pitch Perfect</h2>
+    <p>A system dynamics project modeling aircraft pitch and designing a PD controller to keep the aircraft stable.</p>
+    <a href="/fa25-portfolio-constanceargenson/projects/pitch-perfect/">View Project</a>
+  </div>
+
+
+
 </div>
 
 <style>
@@ -81,3 +90,4 @@ Here are a few engineering and design projects I have worked on at Cornell.
   font-weight: 600;
 }
 </style>
+
