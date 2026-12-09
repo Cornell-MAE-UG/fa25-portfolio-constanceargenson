@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "MAE 3270 Last HW: Torque Wrench Design Portfolio"
+permalink: /projects/torque-wrench/
 ---
 
 MAE 3270 Last HW: Torque Wrench Design Portfolio
