@@ -45,6 +45,12 @@ Here are a few engineering and design projects I have worked on at Cornell.
     <a href="/fa25-portfolio-constanceargenson/projects/pitch-perfect/">View Project</a>
   </div>
 
+<div class="project-card">
+    <img src="/fa25-portfolio-constanceargenson/assets/images/TorqueWrench.png" alt="Torque wrench project image">
+    <h2>Torque Wrench Design</h2>
+    <p>A mechanics of materials design project developing a 600 in-lbf torque wrench, with hand calculations and ANSYS FEM of a baseline and the final design.</p>
+    <a href="/fa25-portfolio-constanceargenson/projects/torque-wrench/">View Project</a>
+  </div>
 
 
 </div>
